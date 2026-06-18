@@ -1,0 +1,1017 @@
+{
+  "CAN": {
+    "country": "Canada",
+    "head_of_state": "Charles III",
+    "head_of_government": "Mark Carney"
+  },
+  "JPN": {
+    "country": "Japan",
+    "head_of_state": "Naruhito",
+    "head_of_government": "Sanae Takaichi"
+  },
+  "NOR": {
+    "country": "Norway",
+    "head_of_state": "Harald V of Norway",
+    "head_of_government": "Jonas Gahr Støre"
+  },
+  "IRL": {
+    "country": "Ireland",
+    "head_of_state": "Catherine Connolly",
+    "head_of_government": "Micheál Martin"
+  },
+  "HUN": {
+    "country": "Hungary",
+    "head_of_state": "Tamás Sulyok",
+    "head_of_government": "Péter Magyar"
+  },
+  "ESP": {
+    "country": "Spain",
+    "head_of_state": "Felipe VI of Spain",
+    "head_of_government": "Pedro Sánchez"
+  },
+  "USA": {
+    "country": "United States",
+    "head_of_state": "Donald Trump",
+    "head_of_government": "Donald Trump"
+  },
+  "BEL": {
+    "country": "Belgium",
+    "head_of_state": "Philippe of Belgium",
+    "head_of_government": "Bart De Wever"
+  },
+  "LUX": {
+    "country": "Luxembourg",
+    "head_of_state": "Guillaume V, Grand Duke of Luxembourg",
+    "head_of_government": "Luc Frieden"
+  },
+  "FIN": {
+    "country": "Finland",
+    "head_of_state": "Alexander Stubb",
+    "head_of_government": "Petteri Orpo"
+  },
+  "SWE": {
+    "country": "Sweden",
+    "head_of_state": "Carl XVI Gustaf of Sweden",
+    "head_of_government": "Ulf Kristersson"
+  },
+  "DNK": {
+    "country": "Denmark",
+    "head_of_state": "Frederik X of Denmark",
+    "head_of_government": "Mette Frederiksen"
+  },
+  "POL": {
+    "country": "Poland",
+    "head_of_state": "Karol Nawrocki",
+    "head_of_government": "Donald Tusk"
+  },
+  "LTU": {
+    "country": "Lithuania",
+    "head_of_state": "Gitanas Nausėda",
+    "head_of_government": "Inga Ruginienė"
+  },
+  "ITA": {
+    "country": "Italy",
+    "head_of_state": "Sergio Mattarella",
+    "head_of_government": "Giorgia Meloni"
+  },
+  "CHE": {
+    "country": "Switzerland",
+    "head_of_state": "Swiss Federal Council",
+    "head_of_government": "Swiss Federal Council"
+  },
+  "AUT": {
+    "country": "Austria",
+    "head_of_state": "Alexander Van der Bellen",
+    "head_of_government": "Christian Stocker"
+  },
+  "GRC": {
+    "country": "Greece",
+    "head_of_state": "Konstantinos Tasoulas",
+    "head_of_government": "Kyriakos Mitsotakis"
+  },
+  "TUR": {
+    "country": "Turkey",
+    "head_of_state": "Recep Tayyip Erdoğan",
+    "head_of_government": "Recep Tayyip Erdoğan"
+  },
+  "PRT": {
+    "country": "Portugal",
+    "head_of_state": "António José Seguro",
+    "head_of_government": "Luís Montenegro"
+  },
+  "URY": {
+    "country": "Uruguay",
+    "head_of_state": "Yamandú Orsi",
+    "head_of_government": "Yamandú Orsi"
+  },
+  "EGY": {
+    "country": "Egypt",
+    "head_of_state": "Abdel Fattah el-Sisi",
+    "head_of_government": "Mostafa Madbouly"
+  },
+  "MEX": {
+    "country": "Mexico",
+    "head_of_state": "Claudia Sheinbaum",
+    "head_of_government": "Claudia Sheinbaum"
+  },
+  "KEN": {
+    "country": "Kenya",
+    "head_of_state": "William Ruto",
+    "head_of_government": "William Ruto"
+  },
+  "ETH": {
+    "country": "Ethiopia",
+    "head_of_state": "Taye Atske Selassie",
+    "head_of_government": "Abiy Ahmed"
+  },
+  "GHA": {
+    "country": "Ghana",
+    "head_of_state": "John Mahama",
+    "head_of_government": "Nana Akufo-Addo"
+  },
+  "FRA": {
+    "country": "France",
+    "head_of_state": "Emmanuel Macron",
+    "head_of_government": "Sébastien Lecornu"
+  },
+  "GBR": {
+    "country": "United Kingdom",
+    "head_of_state": "Charles III",
+    "head_of_government": "Keir Starmer"
+  },
+  "CHN": {
+    "country": "People's Republic of China",
+    "head_of_state": "Xi Jinping",
+    "head_of_government": "Li Qiang"
+  },
+  "BRA": {
+    "country": "Brazil",
+    "head_of_state": "Luiz Inácio Lula da Silva",
+    "head_of_government": "Luiz Inácio Lula da Silva"
+  },
+  "RUS": {
+    "country": "Russia",
+    "head_of_state": "Vladimir Putin",
+    "head_of_government": "Mikhail Mishustin"
+  },
+  "DEU": {
+    "country": "Germany",
+    "head_of_state": "Frank-Walter Steinmeier",
+    "head_of_government": "Friedrich Merz"
+  },
+  "BLR": {
+    "country": "Belarus",
+    "head_of_state": "Alexander Lukashenka",
+    "head_of_government": "Alexander Turchyn"
+  },
+  "ISL": {
+    "country": "Iceland",
+    "head_of_state": "Halla Tómasdóttir",
+    "head_of_government": "Kristrún Mjöll Frostadóttir"
+  },
+  "EST": {
+    "country": "Estonia",
+    "head_of_state": "Alar Karis",
+    "head_of_government": "Kristen Michal"
+  },
+  "LVA": {
+    "country": "Latvia",
+    "head_of_state": "Edgars Rinkēvičs",
+    "head_of_government": "Evika Siliņa"
+  },
+  "UKR": {
+    "country": "Ukraine",
+    "head_of_state": "Volodymyr Zelenskyy",
+    "head_of_government": "Yulia Svyrydenko"
+  },
+  "CZE": {
+    "country": "Czech Republic",
+    "head_of_state": "Petr Pavel",
+    "head_of_government": "Andrej Babiš"
+  },
+  "SVK": {
+    "country": "Slovakia",
+    "head_of_state": "Peter Pellegrini",
+    "head_of_government": "Robert Fico"
+  },
+  "SVN": {
+    "country": "Slovenia",
+    "head_of_state": "Nataša Pirc Musar",
+    "head_of_government": "Janez Janša"
+  },
+  "MDA": {
+    "country": "Moldova",
+    "head_of_state": "Maia Sandu",
+    "head_of_government": "Alexandru Munteanu"
+  },
+  "ROU": {
+    "country": "Romania",
+    "head_of_state": "Nicușor Dan",
+    "head_of_government": "Ilie Bolojan"
+  },
+  "BGR": {
+    "country": "Bulgaria",
+    "head_of_state": "Iliana Iotova",
+    "head_of_government": "Rumen Radev"
+  },
+  "MKD": {
+    "country": "North Macedonia",
+    "head_of_state": "Gordana Siljanovska-Davkova",
+    "head_of_government": "Hristijan Mickoski"
+  },
+  "ALB": {
+    "country": "Albania",
+    "head_of_state": "Bajram Begaj",
+    "head_of_government": "Edi Rama"
+  },
+  "GRL": {
+    "country": "Greenland",
+    "head_of_state": "Frederik X of Denmark",
+    "head_of_government": "Jens-Frederik Nielsen"
+  },
+  "HRV": {
+    "country": "Croatia",
+    "head_of_state": "Zoran Milanović",
+    "head_of_government": "Andrej Plenković"
+  },
+  "BIH": {
+    "country": "Bosnia and Herzegovina",
+    "head_of_state": "Denis Bećirović",
+    "head_of_government": "Borjana Krišto"
+  },
+  "AZE": {
+    "country": "Azerbaijan",
+    "head_of_state": "Ilham Aliyev",
+    "head_of_government": "Ali Asadov"
+  },
+  "AND": {
+    "country": "Andorra",
+    "head_of_state": "Josep-Lluís Serrano Pentinat",
+    "head_of_government": "Xavier Espot Zamora"
+  },
+  "CYP": {
+    "country": "Cyprus",
+    "head_of_state": "Nicos Christodoulides",
+    "head_of_government": "Nicos Christodoulides"
+  },
+  "GEO": {
+    "country": "Georgia",
+    "head_of_state": "Salome Zourabichvili",
+    "head_of_government": "Irakli Kobakhidze"
+  },
+  "KAZ": {
+    "country": "Kazakhstan",
+    "head_of_state": "Qasym-Zhomart Toqaev",
+    "head_of_government": "Älihan Smaiylov"
+  },
+  "MLT": {
+    "country": "Malta",
+    "head_of_state": "Myriam Spiteri Debono",
+    "head_of_government": "Robert Abela"
+  },
+  "MCO": {
+    "country": "Monaco",
+    "head_of_state": "Albert II, Prince of Monaco",
+    "head_of_government": "Philippe Mettoux"
+  },
+  "MNE": {
+    "country": "Montenegro",
+    "head_of_state": "Jakov Milatović",
+    "head_of_government": "Milojko Spajić"
+  },
+  "VAT": {
+    "country": "Vatican City",
+    "head_of_state": "Leo XIV",
+    "head_of_government": "Raffaella Petrini"
+  },
+  "SMR": {
+    "country": "San Marino",
+    "head_of_state": "Italo Righi",
+    "head_of_government": null
+  },
+  "CUB": {
+    "country": "Cuba",
+    "head_of_state": "Miguel Díaz-Canel",
+    "head_of_government": "Manuel Marrero Cruz"
+  },
+  "BLZ": {
+    "country": "Belize",
+    "head_of_state": "Charles III",
+    "head_of_government": "Johnny Briceño"
+  },
+  "BRB": {
+    "country": "Barbados",
+    "head_of_state": "Sandra Mason",
+    "head_of_government": "Mia Mottley"
+  },
+  "IDN": {
+    "country": "Indonesia",
+    "head_of_state": "Prabowo Subianto",
+    "head_of_government": "Prabowo Subianto"
+  },
+  "ZAF": {
+    "country": "South Africa",
+    "head_of_state": "Cyril Ramaphosa",
+    "head_of_government": "Cyril Ramaphosa"
+  },
+  "DZA": {
+    "country": "Algeria",
+    "head_of_state": "Abdelmadjid Tebboune",
+    "head_of_government": "Sifi Ghrieb"
+  },
+  "UZB": {
+    "country": "Uzbekistan",
+    "head_of_state": "Shavkat Mirziyoyev",
+    "head_of_government": "Abdulla Aripov"
+  },
+  "CHL": {
+    "country": "Chile",
+    "head_of_state": "José Antonio Kast",
+    "head_of_government": "José Antonio Kast"
+  },
+  "SGP": {
+    "country": "Singapore",
+    "head_of_state": "Tharman Shanmugaratnam",
+    "head_of_government": "Lawrence Wong"
+  },
+  "LIE": {
+    "country": "Liechtenstein",
+    "head_of_state": "Hans-Adam II, Prince of Liechtenstein",
+    "head_of_government": "Daniel Risch"
+  },
+  "BHR": {
+    "country": "Bahrain",
+    "head_of_state": "Hamad II of Bahrain",
+    "head_of_government": "Salman bin Hamad, Crown Prince of Bahrain"
+  },
+  "ARM": {
+    "country": "Armenia",
+    "head_of_state": "Vahagn Khachatryan",
+    "head_of_government": "Nikol Pashinyan"
+  },
+  "SRB": {
+    "country": "Serbia",
+    "head_of_state": "Aleksandar Vučić",
+    "head_of_government": "Đuro Macut"
+  },
+  "AUS": {
+    "country": "Australia",
+    "head_of_state": "Charles III",
+    "head_of_government": "Anthony Albanese"
+  },
+  "ARG": {
+    "country": "Argentina",
+    "head_of_state": "Javier Milei",
+    "head_of_government": "Javier Milei"
+  },
+  "PER": {
+    "country": "Peru",
+    "head_of_state": "José María Balcázar",
+    "head_of_government": "José María Balcázar"
+  },
+  "PRK": {
+    "country": "North Korea",
+    "head_of_state": "Kim Jong-un",
+    "head_of_government": "Pak Thae-song"
+  },
+  "KHM": {
+    "country": "Cambodia",
+    "head_of_state": "Norodom Sihamoni",
+    "head_of_government": "Hun Manet"
+  },
+  "TLS": {
+    "country": "Timor-Leste",
+    "head_of_state": "José Ramos-Horta",
+    "head_of_government": "Xanana Gusmão"
+  },
+  "TCD": {
+    "country": "Chad",
+    "head_of_state": "Mahamat Déby",
+    "head_of_government": "Albert Pahimi Padacké"
+  },
+  "NZL": {
+    "country": "New Zealand",
+    "head_of_state": "Charles III",
+    "head_of_government": "Christopher Luxon"
+  },
+  "IND": {
+    "country": "India",
+    "head_of_state": "Droupadi Murmu",
+    "head_of_government": "Narendra Modi"
+  },
+  "TUV": {
+    "country": "Tuvalu",
+    "head_of_state": "Charles III",
+    "head_of_government": "Ben Do"
+  },
+  "TON": {
+    "country": "Tonga",
+    "head_of_state": "Tupou VI of Tonga",
+    "head_of_government": "Fatafehi Fakafānua, 8th Lord Fakafānua"
+  },
+  "WSM": {
+    "country": "Samoa",
+    "head_of_state": "Va'aletoa Sualauvi II",
+    "head_of_government": "Fiamē Naomi Mataʻafa"
+  },
+  "SLB": {
+    "country": "Solomon Islands",
+    "head_of_state": "Charles III",
+    "head_of_government": "Jeremiah Manele"
+  },
+  "VUT": {
+    "country": "Vanuatu",
+    "head_of_state": "Nikenike Vurobaravu",
+    "head_of_government": "Bob Loughman"
+  },
+  "PNG": {
+    "country": "Papua New Guinea",
+    "head_of_state": "Charles III",
+    "head_of_government": "James Marape"
+  },
+  "PLW": {
+    "country": "Palau",
+    "head_of_state": "Surangel Whipps Jr.",
+    "head_of_government": "Surangel Whipps Jr."
+  },
+  "NRU": {
+    "country": "Nauru",
+    "head_of_state": "David Adeang",
+    "head_of_government": "David Adeang"
+  },
+  "FSM": {
+    "country": "Federated States of Micronesia",
+    "head_of_state": "Wesley Simina",
+    "head_of_government": "Wesley Simina"
+  },
+  "MHL": {
+    "country": "Marshall Islands",
+    "head_of_state": "Hilda Heine",
+    "head_of_government": "Hilda Heine"
+  },
+  "KIR": {
+    "country": "Kiribati",
+    "head_of_state": "Taneti Maamau",
+    "head_of_government": "Taneti Maamau"
+  },
+  "MNG": {
+    "country": "Mongolia",
+    "head_of_state": "Khurelsukh Ukhnaa",
+    "head_of_government": "Uchral Nyam-Osor"
+  },
+  "CUW": {
+    "country": "Curaçao",
+    "head_of_state": "William Alexander of the Netherlands",
+    "head_of_government": "Gilmar Pisas"
+  },
+  "SXM": {
+    "country": "Sint Maarten",
+    "head_of_state": "Eugene Holiday",
+    "head_of_government": "Leona Marlin-Romeo"
+  },
+  "COK": {
+    "country": "Cook Islands",
+    "head_of_state": "Charles III",
+    "head_of_government": "Mark Brown"
+  },
+  "NLD": {
+    "country": "Kingdom of the Netherlands",
+    "head_of_state": "William Alexander of the Netherlands",
+    "head_of_government": "Rob Jetten"
+  },
+  "NIU": {
+    "country": "Niue",
+    "head_of_state": "Charles III",
+    "head_of_government": "Dalton Tagelagi"
+  },
+  "PSE": {
+    "country": "Palestine",
+    "head_of_state": "Mahmoud Abbas",
+    "head_of_government": "Mohammad Mustafa"
+  },
+  "SUR": {
+    "country": "Suriname",
+    "head_of_state": "Jennifer Geerlings-Simons",
+    "head_of_government": "Jennifer Geerlings-Simons"
+  },
+  "PRY": {
+    "country": "Paraguay",
+    "head_of_state": "Santiago Peña Palacios",
+    "head_of_government": "Santiago Peña Palacios"
+  },
+  "GUY": {
+    "country": "Guyana",
+    "head_of_state": "Irfaan Ali",
+    "head_of_government": "Mark Phillips"
+  },
+  "ECU": {
+    "country": "Ecuador",
+    "head_of_state": "Daniel Noboa",
+    "head_of_government": "Daniel Noboa"
+  },
+  "ABW": {
+    "country": "Aruba",
+    "head_of_state": "William Alexander of the Netherlands",
+    "head_of_government": "Evelyn Wever-Croes"
+  },
+  "FJI": {
+    "country": "Fiji",
+    "head_of_state": "Wiliame Katonivere",
+    "head_of_government": "Sitiveni Rabuka"
+  },
+  "VEN": {
+    "country": "Venezuela",
+    "head_of_state": "Delcy Rodriguez",
+    "head_of_government": null
+  },
+  "RWA": {
+    "country": "Rwanda",
+    "head_of_state": "Paul Kagame",
+    "head_of_government": "Justin Nsengiyumva"
+  },
+  "STP": {
+    "country": "São Tomé and Príncipe",
+    "head_of_state": "Carlos Vila Nova",
+    "head_of_government": "Américo Ramos"
+  },
+  "SEN": {
+    "country": "Senegal",
+    "head_of_state": "Bassirou Diomaye Faye",
+    "head_of_government": "Bassirou Diomaye Faye"
+  },
+  "SYC": {
+    "country": "Seychelles",
+    "head_of_state": "Patrick Herminie",
+    "head_of_government": "Patrick Herminie"
+  },
+  "SLE": {
+    "country": "Sierra Leone",
+    "head_of_state": "Julius Maada Bio",
+    "head_of_government": "David Sengeh"
+  },
+  "SOM": {
+    "country": "Somalia",
+    "head_of_state": "Hassan Sheikh Mohamud",
+    "head_of_government": "Mohamed Hussein Roble"
+  },
+  "SDN": {
+    "country": "Sudan",
+    "head_of_state": "Abdel Fattah al-Burhan",
+    "head_of_government": "Abdalla Hamdok"
+  },
+  "SWZ": {
+    "country": "Eswatini",
+    "head_of_state": "Mswati III",
+    "head_of_government": "Edeupa Yerimin"
+  },
+  "XKS": {
+    "country": "Kosovo",
+    "head_of_state": "Albulena Haxhiu",
+    "head_of_government": "Albin Kurti"
+  },
+  "COL": {
+    "country": "Colombia",
+    "head_of_state": "Gustavo Petro",
+    "head_of_government": "Gustavo Petro"
+  },
+  "BOL": {
+    "country": "Bolivia",
+    "head_of_state": "Rodrigo Paz Perota",
+    "head_of_government": "Rodrigo Paz Perota"
+  },
+  "TTO": {
+    "country": "Trinidad and Tobago",
+    "head_of_state": "Christine Kangaloo",
+    "head_of_government": "Kamla Persad-Bissessar"
+  },
+  "VCT": {
+    "country": "Saint Vincent and the Grenadines",
+    "head_of_state": "Charles III",
+    "head_of_government": "Godwin Friday"
+  },
+  "LCA": {
+    "country": "Saint Lucia",
+    "head_of_state": "Charles III",
+    "head_of_government": "Philip J. Pierre"
+  },
+  "KNA": {
+    "country": "Saint Kitts and Nevis",
+    "head_of_state": "Charles III",
+    "head_of_government": "Terrance Drew"
+  },
+  "JAM": {
+    "country": "Jamaica",
+    "head_of_state": "Charles III",
+    "head_of_government": "Andrew Holness"
+  },
+  "GRD": {
+    "country": "Grenada",
+    "head_of_state": "Charles III",
+    "head_of_government": "Dickon Mitchell"
+  },
+  "GTM": {
+    "country": "Guatemala",
+    "head_of_state": "Bernardo Arévalo de León",
+    "head_of_government": "Bernardo Arévalo de León"
+  },
+  "BHS": {
+    "country": "The Bahamas",
+    "head_of_state": "Charles III",
+    "head_of_government": "Philip \"Brave\" Davis"
+  },
+  "ATG": {
+    "country": "Antigua and Barbuda",
+    "head_of_state": "Charles III",
+    "head_of_government": "Gaston Browne"
+  },
+  "HND": {
+    "country": "Honduras",
+    "head_of_state": "Nasry Asfura",
+    "head_of_government": "Nasry Asfura"
+  },
+  "DMA": {
+    "country": "Dominica",
+    "head_of_state": "Sylvanie Burton",
+    "head_of_government": "Roosevelt Skerrit"
+  },
+  "DOM": {
+    "country": "Dominican Republic",
+    "head_of_state": "Luis Abinader",
+    "head_of_government": "Luis Abinader"
+  },
+  "HTI": {
+    "country": "Haiti",
+    "head_of_state": "Transitional Presidential Council",
+    "head_of_government": "Alix Didier Fils-Aimé"
+  },
+  "SLV": {
+    "country": "El Salvador",
+    "head_of_state": "Nayib Bukele",
+    "head_of_government": "Nayib Bukele"
+  },
+  "IRN": {
+    "country": "Iran",
+    "head_of_state": "Mojtaba Khamenei",
+    "head_of_government": "Masoud Pezeshkian"
+  },
+  "IRQ": {
+    "country": "Iraq",
+    "head_of_state": "Abdul Latif Rashid",
+    "head_of_government": "Muhammad Shia' al-Sudani"
+  },
+  "CRI": {
+    "country": "Costa Rica",
+    "head_of_state": "Rodrigo Chaves",
+    "head_of_government": "Rodrigo Chaves"
+  },
+  "ISR": {
+    "country": "Israel",
+    "head_of_state": "Isaac Herzog",
+    "head_of_government": "Benjamin Netanyahu"
+  },
+  "PAN": {
+    "country": "Panama",
+    "head_of_state": "José Raúl Mulino",
+    "head_of_government": "José Raúl Mulino"
+  },
+  "YEM": {
+    "country": "Yemen",
+    "head_of_state": "Rashad al-Alimi",
+    "head_of_government": "Salem Saleh bin Braik"
+  },
+  "JOR": {
+    "country": "Jordan",
+    "head_of_state": "Abdullah II of Jordan",
+    "head_of_government": "Jafar Hassan"
+  },
+  "NIC": {
+    "country": "Nicaragua",
+    "head_of_state": "Daniel Ortega",
+    "head_of_government": "Daniel Ortega"
+  },
+  "KGZ": {
+    "country": "Kyrgyzstan",
+    "head_of_state": "Sadyr Japarov",
+    "head_of_government": "Adylbek Kasymaliev"
+  },
+  "KWT": {
+    "country": "Kuwait",
+    "head_of_state": "Mishal Al-Ahmad Al-Jaber Al-Sabah",
+    "head_of_government": "Sabah Al-Khalid Al-Sabah"
+  },
+  "LAO": {
+    "country": "Laos",
+    "head_of_state": "Thongloun Sisoulith",
+    "head_of_government": "Sonexay Siphandone"
+  },
+  "LBN": {
+    "country": "Lebanon",
+    "head_of_state": "Joseph Aoun",
+    "head_of_government": "Nawaf Salam"
+  },
+  "MDV": {
+    "country": "Maldives",
+    "head_of_state": "Mohamed Muizzu",
+    "head_of_government": "Mohamed Muizzu"
+  },
+  "MYS": {
+    "country": "Malaysia",
+    "head_of_state": "Ibrahim Iskandar of Johor",
+    "head_of_government": "Anwar Ibrahim"
+  },
+  "MMR": {
+    "country": "Myanmar",
+    "head_of_state": "Myint Swe",
+    "head_of_government": "Min Aung Hlaing"
+  },
+  "NPL": {
+    "country": "Nepal",
+    "head_of_state": "Ram Chandra Poudel",
+    "head_of_government": "Pushpa Kamal Dahal"
+  },
+  "OMN": {
+    "country": "Oman",
+    "head_of_state": "Haitham bin Tarik Al Said",
+    "head_of_government": "Haitham bin Tarik Al Said"
+  },
+  "PAK": {
+    "country": "Pakistan",
+    "head_of_state": "Asif Ali Zardari",
+    "head_of_government": "Shehbaz Sharif"
+  },
+  "QAT": {
+    "country": "Qatar",
+    "head_of_state": "Tamim bin Hamad Al",
+    "head_of_government": "Mohammed bin Abdulrahman Al Thani"
+  },
+  "SAU": {
+    "country": "Saudi Arabia",
+    "head_of_state": "Salman bin Abdulaziz Al Saud",
+    "head_of_government": "Salman bin Abdulaziz Al Saud"
+  },
+  "LKA": {
+    "country": "Sri Lanka",
+    "head_of_state": "Anura Kumara Dissanayake",
+    "head_of_government": "Harini Amarasuriya"
+  },
+  "SYR": {
+    "country": "Syria",
+    "head_of_state": "Ahmed al-Sharaa",
+    "head_of_government": null
+  },
+  "TJK": {
+    "country": "Tajikistan",
+    "head_of_state": "Emomali Rahmon",
+    "head_of_government": "Kokhir Rasulzoda"
+  },
+  "TWN": {
+    "country": "Taiwan",
+    "head_of_state": "Lai Ching-te",
+    "head_of_government": "Cho Jung-tai"
+  },
+  "THA": {
+    "country": "Thailand",
+    "head_of_state": "Vajiralongkorn",
+    "head_of_government": "Paetongtarn Shinawatra"
+  },
+  "TKM": {
+    "country": "Turkmenistan",
+    "head_of_state": "Serdar Berdimuhamedow",
+    "head_of_government": "Serdar Berdimuhamedow"
+  },
+  "ARE": {
+    "country": "United Arab Emirates",
+    "head_of_state": "Mohammed Bin Zayed Al Nahyan",
+    "head_of_government": "Mohammed bin Rashid Al Maktoum"
+  },
+  "VNM": {
+    "country": "Vietnam",
+    "head_of_state": "Tô Lâm",
+    "head_of_government": "Phạm Minh Chính"
+  },
+  "KOR": {
+    "country": "South Korea",
+    "head_of_state": "Lee Jae Myung",
+    "head_of_government": "Lee Jae Myung"
+  },
+  "AFG": {
+    "country": "Afghanistan",
+    "head_of_state": "Hibatullah Akhundzada",
+    "head_of_government": "Mohammad Hasan Akhund"
+  },
+  "BGD": {
+    "country": "Bangladesh",
+    "head_of_state": "Mohammad Shahabuddin",
+    "head_of_government": "Muhammad Yunus"
+  },
+  "MLI": {
+    "country": "Mali",
+    "head_of_state": "Assimi Goïta",
+    "head_of_government": "Abdoulaye Maïga"
+  },
+  "AGO": {
+    "country": "Angola",
+    "head_of_state": "João Lourenço",
+    "head_of_government": "João Lourenço"
+  },
+  "BTN": {
+    "country": "Bhutan",
+    "head_of_state": "Jigme Khesar Namgyel Wangchuck",
+    "head_of_government": "Tshering Tobgay"
+  },
+  "BRN": {
+    "country": "Brunei",
+    "head_of_state": "Hassanal Bolkiah I of Brunei",
+    "head_of_government": "Hassanal Bolkiah I of Brunei"
+  },
+  "TZA": {
+    "country": "Tanzania",
+    "head_of_state": "Samia Suluhu Hassan",
+    "head_of_government": "Samia Suluhu Hassan"
+  },
+  "PHL": {
+    "country": "Philippines",
+    "head_of_state": "Bongbong Marcos",
+    "head_of_government": "Bongbong Marcos"
+  },
+  "CAF": {
+    "country": "Central African Republic",
+    "head_of_state": "Faustin-Archange Touadéra",
+    "head_of_government": "Félix Moloua"
+  },
+  "TGO": {
+    "country": "Togo",
+    "head_of_state": "Jean-Lucien Savi de Tové",
+    "head_of_government": "Faure Essozimna Gnassingbé"
+  },
+  "TUN": {
+    "country": "Tunisia",
+    "head_of_state": "Kais Saied",
+    "head_of_government": "Sarra Zaafrani"
+  },
+  "ZMB": {
+    "country": "Zambia",
+    "head_of_state": "Hakainde Hichilema",
+    "head_of_government": "Edgar Lungu"
+  },
+  "ZWE": {
+    "country": "Zimbabwe",
+    "head_of_state": "Emmerson Mnangagwa",
+    "head_of_government": "Emmerson Mnangagwa"
+  },
+  "SSD": {
+    "country": "South Sudan",
+    "head_of_state": "Salva Kiir Mayardit",
+    "head_of_government": "Salva Kiir Mayardit"
+  },
+  "BEN": {
+    "country": "Benin",
+    "head_of_state": "Romuald Wadagni",
+    "head_of_government": "Patrice Talon"
+  },
+  "BWA": {
+    "country": "Botswana",
+    "head_of_state": "Duma Boko",
+    "head_of_government": null
+  },
+  "BFA": {
+    "country": "Burkina Faso",
+    "head_of_state": "Ibrahim Traoré",
+    "head_of_government": "Apollinaire Joachim Kyélem de Tambèla"
+  },
+  "BDI": {
+    "country": "Burundi",
+    "head_of_state": "Évariste Ndayishimiye",
+    "head_of_government": "Gervais Ndirakobuca"
+  },
+  "COM": {
+    "country": "Comoros",
+    "head_of_state": "Azali Assoumani",
+    "head_of_government": "Azali Assoumani"
+  },
+  "COG": {
+    "country": "Republic of the Congo",
+    "head_of_state": "Denis Sassou-Nguesso",
+    "head_of_government": "Anatole Collinet Makosso"
+  },
+  "COD": {
+    "country": "Democratic Republic of the Congo",
+    "head_of_state": "Félix Tshisekedi",
+    "head_of_government": "Ilunga Ilunkamba Sylvestre"
+  },
+  "DJI": {
+    "country": "Djibouti",
+    "head_of_state": "Ismail Omar Guelleh",
+    "head_of_government": "Abdoulkader Kamil Mohamed"
+  },
+  "GNQ": {
+    "country": "Equatorial Guinea",
+    "head_of_state": "Teodoro Obiang",
+    "head_of_government": "Manuel Osa Nsue Nsua"
+  },
+  "ERI": {
+    "country": "Eritrea",
+    "head_of_state": "Isaias Afwerki",
+    "head_of_government": "Isaias Afwerki"
+  },
+  "GAB": {
+    "country": "Gabon",
+    "head_of_state": "Brice Clotaire Oligui Nguema",
+    "head_of_government": "Raymond Ndong Sima"
+  },
+  "GMB": {
+    "country": "The Gambia",
+    "head_of_state": "Adama Barrow",
+    "head_of_government": "Adama Barrow"
+  },
+  "GIN": {
+    "country": "Guinea",
+    "head_of_state": "Mamady Doumbouya",
+    "head_of_government": "Bah Oury"
+  },
+  "GNB": {
+    "country": "Guinea-Bissau",
+    "head_of_state": "José Mário Vaz",
+    "head_of_government": "Rui Duarte de Barros"
+  },
+  "CIV": {
+    "country": "Ivory Coast",
+    "head_of_state": "Alassane Ouattara",
+    "head_of_government": "Robert Beugré Mambé"
+  },
+  "CMR": {
+    "country": "Cameroon",
+    "head_of_state": "Paul Biya",
+    "head_of_government": "Joseph Ngute"
+  },
+  "CPV": {
+    "country": "Cape Verde",
+    "head_of_state": "José Maria Neves",
+    "head_of_government": "Ulisses Correia e Silva"
+  },
+  "LSO": {
+    "country": "Lesotho",
+    "head_of_state": "Letsie III of Lesotho",
+    "head_of_government": "Sam Matekane"
+  },
+  "LBR": {
+    "country": "Liberia",
+    "head_of_state": "Joseph Boakai",
+    "head_of_government": "Joseph Boakai"
+  },
+  "LBY": {
+    "country": "Libya",
+    "head_of_state": "Mohamed al-Menfi",
+    "head_of_government": "Abd al-Hamid Dbeibeh"
+  },
+  "MDG": {
+    "country": "Madagascar",
+    "head_of_state": "Michael Randrianirina",
+    "head_of_government": "Ruphin Zafisambo"
+  },
+  "MWI": {
+    "country": "Malawi",
+    "head_of_state": "Peter Mutharika",
+    "head_of_government": "Lazarus Chakwera"
+  },
+  "MRT": {
+    "country": "Mauritania",
+    "head_of_state": "Mohamed Ould Ghazouani",
+    "head_of_government": "Moctar Ould Djay"
+  },
+  "MUS": {
+    "country": "Mauritius",
+    "head_of_state": "Dharam Gokhool",
+    "head_of_government": "Pravind Jugnauth"
+  },
+  "MAR": {
+    "country": "Morocco",
+    "head_of_state": "Mohammed VI of Morocco",
+    "head_of_government": "Aziz Akhannouch"
+  },
+  "MOZ": {
+    "country": "Mozambique",
+    "head_of_state": "Daniel Chapo",
+    "head_of_government": "Maria Benvinda Levy"
+  },
+  "NAM": {
+    "country": "Namibia",
+    "head_of_state": "Netumbo Nandi-Ndaitwah",
+    "head_of_government": "Elijah Ngurare"
+  },
+  "NER": {
+    "country": "Niger",
+    "head_of_state": "Abdourahamane Tchiani",
+    "head_of_government": "Ali Lamine Zeine"
+  },
+  "NGA": {
+    "country": "Nigeria",
+    "head_of_state": "Bola Ahmed Tinubu",
+    "head_of_government": "Bola Ahmed Tinubu"
+  },
+  "UGA": {
+    "country": "Uganda",
+    "head_of_state": "Yoweri Museveni",
+    "head_of_government": "Robinah Nabbanja"
+  }
+}
